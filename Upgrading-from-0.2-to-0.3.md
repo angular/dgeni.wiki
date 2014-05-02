@@ -1,5 +1,4 @@
-
-## Processors `init` method
+## Processors
 
 The `init(config, injectables)` method is deprecated. Instead you can:
 
