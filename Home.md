@@ -1,1 +1,1 @@
-Welcome to the dgeni wiki! Test
+Welcome to the dgeni wiki!
